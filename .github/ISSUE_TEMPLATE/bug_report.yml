@@ -1,0 +1,56 @@
+name: Wrong size or broken file
+description: A model does not match its drawing or a file will not open
+title: "fix: "
+labels: ["bug"]
+assignees:
+  - zaccesss
+body:
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project?
+      options:
+        - Clamp
+        - Crosshead
+        - Hairdryer
+        - More than one
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Which file?
+      description: "Such as models/clamp/parts/cap.step."
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: "For a size, give what you measured and where. For a file that will not open, give the whole message."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should it be?
+      description: "Say which drawing or table it comes from."
+    validations:
+      required: true
+  - type: input
+    id: program
+    attributes:
+      label: Program and version
+      description: "The one you opened it in, such as FreeCAD 1.0."
+    validations:
+      required: true
+  - type: dropdown
+    id: ai-use
+    attributes:
+      label: AI use
+      description: "Required. Did AI help you find, test or check this? Write the title and description yourself either way. See the [AI policy](https://github.com/zaccesss/ai-policy). Dictation, translation and spelling tools do not count."
+      options:
+        - No AI was used
+        - "Yes: AI helped me find, test or check it"
+    validations:
+      required: true

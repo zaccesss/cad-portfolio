@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: CAD Portfolio
+abstract: >-
+  A bolted clamp, a crosshead and a hairdryer, each drawn flat with its sizes and built as a 3D model, with STEP and STL files for every part.
+authors:
+  - family-names: Adjei
+    given-names: Isaac
+    orcid: "https://orcid.org/0009-0001-8298-5098"
+    affiliation: Aston University
+    website: https://isaacadjei.me
+version: 1.0.0
+date-released: "2027-01-01"
+repository-code: https://github.com/zaccesss/cad-portfolio
+license: MIT
+type: dataset
+keywords:
+  - cad
+  - 3d modelling
+  - technical drawing
+  - step
+  - stl

@@ -1,0 +1,7 @@
+# Normalise line endings to LF on commit, LF on checkout
+* text=auto eol=lf
+
+*.step text eol=lf
+*.stl binary
+*.webp binary
+*.dxf -text

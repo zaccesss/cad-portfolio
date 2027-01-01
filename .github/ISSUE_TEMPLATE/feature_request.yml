@@ -1,0 +1,41 @@
+name: Suggestion
+description: Another file format, a missing part or a better way to build one
+title: "feat: "
+labels: ["enhancement"]
+assignees:
+  - zaccesss
+body:
+  - type: dropdown
+    id: project
+    attributes:
+      label: Which project?
+      options:
+        - Clamp
+        - Crosshead
+        - Hairdryer
+        - All of them
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+      description: "What is hard or missing today?"
+    validations:
+      required: true
+  - type: dropdown
+    id: ai-use
+    attributes:
+      label: AI use
+      description: "Required. Did AI help you find, test or check this? Write the title and description yourself either way. See the [AI policy](https://github.com/zaccesss/ai-policy). Dictation, translation and spelling tools do not count."
+      options:
+        - No AI was used
+        - "Yes: AI helped me find, test or check it"
+    validations:
+      required: true
